@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--5
 ## Making Player to collect the ammo and increase the bullet spawn Count.
-## NAME : MOHAMED NIZAMUDDIN A
-## REG NO: 212224040194
+## NAME : VISHAL S B
+## REG NO: 212225220121
 # Aim:
 To create ammo to increase the bullet count and increase the bullet spawn count.
 
